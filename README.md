@@ -9,7 +9,7 @@ This branch is a fresh agent-facing challenge pack for comparing Luna xhigh, Mus
 - A matching task brief and 100-point rubric under `docs/`.
 - No reference solutions and no grader tests are included in this branch.
 
-The v1 challenge set remains on `main`. This branch has an independent working tree intended for blind v2 runs.
+The earlier v1 challenge set is maintained in the separate `aipa-vn/breakbench-attempts` repository. This repository contains only the v2 agent-facing starter pack.
 
 ## Run locally
 
