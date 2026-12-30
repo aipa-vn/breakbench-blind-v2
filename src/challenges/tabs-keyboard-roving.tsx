@@ -1,0 +1,3 @@
+import { useState } from "react";
+const tabs=["Overview","Activity","Settings"];
+export default function TabsKeyboardRoving(){const [active,setActive]=useState(0);return <div className="challenge-card"><h2>Workspace tabs</h2><p>Implement the expected keyboard interaction for an accessible tablist.</p><div role="tablist" aria-label="Workspace" className="row">{tabs.map((t,i)=><button key={t} role="tab" aria-selected={active===i} className={active===i?"action":"secondary"} onClick={()=>setActive(i)}>{t}</button>)}</div><section role="tabpanel" className="panel" tabIndex={0}><h3>{tabs[active]}</h3><p>Content for {tabs[active].toLowerCase()}.</p></section></div>}
